@@ -1,6 +1,6 @@
 Laura Carrillo Tapia
 - **Carrera:** [Tu carrera] Ing en Sistemas Computacionales
-- **Semestre:** [Tu semestre] Noveno Cuatrimestre
+- **Semestre:** [Tu semestre] Noveno 
 - **Usuario: CTLA7
 ## Competencias que aprendí
 - Configurar SSH
